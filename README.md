@@ -212,7 +212,7 @@ For questions, bug reports, or collaboration inquiries, open an issue on this re
 
 ## License & Usage
 
-Copyright (c) 2025 Seth Robertson — Southern Adventist University School of Engineering & Physics
+Copyright (c) 2026 Seth Robertson — Southern Adventist University School of Engineering & Physics
 
 **This software is provided for educational and academic purposes only.**
 
